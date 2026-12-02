@@ -1,0 +1,6 @@
+{
+  "name": "Quy Luật Đánh Vần Tiếng Anh",
+  "description": "Ứng dụng học quy luật đánh vần, trọng âm, sơ đồ tư duy phụ âm - nguyên âm và bảng IPA trực quan theo sách Quy luật Đánh vần Tiếng Anh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
